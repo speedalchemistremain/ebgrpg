@@ -1,0 +1,28 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Gradle
+build/
+.gradle/
+.kotlin/
+*.build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local artifacts
+local.properties
+gradle_out.txt
+gradle_err.txt
+build_log.txt
+
+# Test / debug artifacts
+*.apk
+test_analysis.kts
+u*.xml
+ui*.xml
+ut*.xml
